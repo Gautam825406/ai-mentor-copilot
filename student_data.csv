@@ -1,0 +1,4 @@
+student_id,name,batch,subject,topic,score,accuracy,attendance,assignments_completed
+S101,Rahul,Batch A,Math,Algebra,45,52,68,6
+S102,Priya,Batch A,Physics,Motion,78,82,91,9
+S103,Aman,Batch B,Chemistry,Organic,39,48,60,4
